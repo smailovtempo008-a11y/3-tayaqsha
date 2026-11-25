@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>3 Таяқша</title>
+<meta name="description" content="3 Tayaqsha: Семейдегі суши мен пицца кафесі. Сеттер, жеткізу 500 ₸, тапсырыс WhatsApp арқылы.">
+<meta name="theme-color" content="#2B6796">
+<meta property="og:title" content="3 Таяқша · Семей">
+<meta property="og:description" content="Суши сеттері мен пицца. Жеткізу 500 ₸, күту 1,5–2 сағат. Тапсырыс WhatsApp арқылы.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/img/logo-sm.png">
+<link rel="apple-touch-icon" href="assets/img/logo-sm.png">
+<meta property="og:image" content="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="bgG" cx="72%" cy="28%" r="85%"><stop offset="0" stop-color="#ffe27a"/><stop offset=".55" stop-color="#ffc72c"/><stop offset="1" stop-color="#f5a800"/></radialGradient>
+    <radialGradient id="pg" cx="38%" cy="32%" r="80%"><stop offset="0" stop-color="#34343a"/><stop offset="1" stop-color="#17171a"/></radialGradient>
+  </defs>
+</svg>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top">
+  <div class="in">
+    <div class="bar-in">
+      <a class="logo" href="#home" aria-label="TAYAQSHA Семей"><img src="assets/img/logo-sm.png" alt="" width="46" height="40"><span>TAYAQSHA<small>СЕМЕЙ</small></span></a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#home" data-t="nav_home"></a><a href="#menu" data-t="nav_menu"></a><a href="#promo" data-t="nav_promo"></a><a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>
+      </nav>
+      <div class="tools">
+        <div class="lang" role="group" aria-label="Тіл / Язык"><button data-l="kk" aria-pressed="true">ҚАЗ</button><button data-l="ru" aria-pressed="false">РУС</button></div>
+        <button class="ib" id="cartBtn" type="button" aria-label="Себет"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cnt" id="cnt" hidden>0</span></button>
+        <button class="ib" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="mnav" id="mnav"><div class="in">
+    <a href="#home" data-t="nav_home"></a><a href="#menu" data-t="nav_menu"></a><a href="#promo" data-t="nav_promo"></a><a href="#about" data-t="nav_about"></a><a href="#contact" data-t="nav_contact"></a>
+  </div></div>
+</header>
+
+<main>
+  <div class="hero" id="home"><div class="in"><div class="hero-g">
+    <div class="hmedia"><div id="hmedia"></div><span class="orbit" aria-hidden="true"></span><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span class="hhint" id="hhint" data-t="drag_hint"></span></div>
+    <div>
+      <div class="eyebrow" data-t="eyebrow"></div>
+      <h1 data-h="h1"></h1>
+      <p class="lead" data-t="lead"></p>
+      <div class="btns">
+        <a class="btn" href="#menu"><span data-t="btn_menu"></span><span class="ar" aria-hidden="true">→</span></a>
+        <button class="btn ghost" type="button" id="heroOrder" data-t="btn_order"></button>
+      </div>
+      <div class="chips">
+        <div class="chip"><b>1,5–2</b><span data-t="chip_wait"></span></div>
+        <div class="chip"><b>500 ₸</b><span data-t="chip_del"></span></div>
+        <div class="chip"><b>09:00–01:00</b></div>
+      </div>
+    </div>
+  </div></div></div>
+
+  <div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div>
+
+  <section id="menu"><div class="in">
+    <div class="sec-h rv"><h2 data-t="menu_h"></h2><p class="sub" data-t="menu_sub"></p></div>
+    <div class="filters">
+      <div class="cats" id="cats" role="group" aria-label="Бағасы"></div>
+      <div class="srow"><div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="q" type="search" autocomplete="off" aria-label="Іздеу"></div><select id="sort" class="sort" aria-label="Сұрыптау"></select></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="photonote" data-t="photonote"></p>
+  </div></section>
+
+  <section id="promo"><div class="in">
+    <div class="sec-h rv"><h2 data-t="promo_h"></h2></div>
+    <div class="pgrid rv" id="promos"></div>
+  </div></section>
+
+  <section id="about"><div class="in">
+    <div class="agrid rv">
+      <div class="about sec-h"><h2 data-t="about_h"></h2><p data-t="about_p"></p></div>
+      <div class="facts">
+        <div class="fact"><small data-t="f_wait"></small><strong data-t="f_wait_v"></strong></div>
+        <div class="fact"><small data-t="f_del"></small><strong>500 ₸</strong></div>
+        <div class="fact"><small data-t="f_hours"></small><strong>09:00–01:00</strong></div>
+        <div class="fact"><small data-t="f_order"></small><strong data-t="f_order_v"></strong></div>
+        <div class="fact wide"><small data-t="f_addr"></small><strong data-t="addr"></strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="reviews"><div class="in">
+    <div class="sec-h rv"><h2 data-t="rev_h"></h2></div>
+    <div class="revs rv" id="revs"></div>
+  </div></section>
+
+  <section id="contact"><div class="in">
+    <div class="sec-h rv"><h2 data-t="contact_h"></h2></div>
+    <div class="cgrid rv">
+      <div>
+        <div class="crowi"><small data-t="c_phone"></small><a href="#contact">+7 778 124 76 99</a></div>
+        <div class="crowi"><small data-t="c_addr"></small><span data-t="addr"></span></div>
+        <div class="crowi"><small data-t="c_hours"></small><span>09:00–01:00</span></div>
+        <div class="crowi"><small>Instagram</small><a href="https://www.instagram.com/3_tayaqsha_semey" target="_blank" rel="noopener">@3_tayaqsha_semey</a></div>
+      </div>
+      <div>
+        <div class="crowi"><small data-t="c_del"></small><span data-t="deldesc"></span></div>
+        <div class="cact"><a class="btn wa" href="https://wa.me/77781247699" target="_blank" rel="noopener">WhatsApp</a><button class="btn ghost" type="button" id="contactOrder" data-t="btn_order"></button></div>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="in"><span>© 3 TAYAQSHA · Семей</span><span data-t="foot"></span></div></footer>
+
+<div class="bbar" id="bbar" hidden><button class="btn" type="button" id="barBtn"><span id="barL"></span><span id="barR"></span></button></div>
+<div class="sov" id="sov"></div>
+<div class="setm" id="setm" role="dialog" aria-modal="true" aria-labelledby="smName" aria-hidden="true"><div class="sm-in" id="smIn"></div></div>
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dt" aria-hidden="true">
+  <div class="dh"><h3 id="dt" data-t="cart_h"></h3><button class="ib" id="dClose" type="button" aria-label="Жабу"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="db">
+    <ul class="lines" id="lines"></ul>
+    <form class="form" id="form" autocomplete="on">
+      <label for="nm"><span data-t="name"></span><input id="nm" name="name" type="text" autocomplete="name"></label>
+      <label for="ad"><span data-t="address"></span><input id="ad" name="address" type="text" autocomplete="street-address"></label>
+      <label for="cm"><span data-t="comment"></span><textarea id="cm" name="comment"></textarea></label>
+      <fieldset class="pay"><legend data-t="pay"></legend>
+        <label class="po"><input type="radio" name="pay" value="cash" checked><span data-t="pay_cash"></span></label>
+        <label class="po"><input type="radio" name="pay" value="kaspi"><span data-t="pay_kaspi"></span></label>
+      </fieldset>
+      <p class="delnote" data-t="delnote"></p>
+      <a class="btn wa" id="wa" href="https://wa.me/77781247699" target="_blank" rel="noopener"><span data-t="send"></span></a>
+      <div class="msg" id="msg" role="status"></div>
+      <p class="remember" data-t="remember"></p>
+    </form>
+  </div>
+</aside>
+
+<script>document.write('<script src="data/menu.js?v='+Date.now()+'"><\/script>')</script>
+<script src="data/content.js"></script>
+<script src="js/hero3d.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
